@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style.css">
+  <title>Progress</title>
+</head>
+<body class="page">
+  <h1 class="heading">Progress</h1>
+  <main class="main">
+    <div class="bar" id="bar">
+      <div class="bar-inner"></div>
+    </div>
+    <ul class="controllers">
+      <li class="controller">
+        <label class="controller-btn">
+          <input class="controller-input" type="text" value="100" id="value"></input>
+          Value
+        </label>
+      </li>
+      <li class="controller">
+        <label class="controller-btn">
+          <input class="controller-input toggle" type="checkbox" id="animate"></input>
+          Animate
+        </label>
+      </li>
+      <li class="controller">
+        <label class="controller-btn">
+          <input class="controller-input toggle" type="checkbox" id="hide"></input>
+          Hide
+        </label>
+      </li>
+    </ul>
+  </main>
+</body>
+<script src="./script.js"></script>
+</html>
